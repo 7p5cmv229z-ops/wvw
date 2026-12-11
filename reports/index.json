@@ -3,7 +3,45 @@
   "axiTheme": "default",
   "glass": false,
   "glassSurfaces": false,
+  "generator": {
+    "app": "axibridge",
+    "version": "3.35.0"
+  },
   "entries": [
+    {
+      "id": "20261210-233446-ii0u",
+      "title": "Untîd",
+      "commanders": [
+        "Untîd"
+      ],
+      "guild": {
+        "id": "6C45F3C8-F21C-EF11-81AB-8B4A188BDE13",
+        "name": "Dolyak Sanctuary",
+        "tag": "YaK"
+      },
+      "dateStart": "2026-12-10T22:34:46.000Z",
+      "dateEnd": "2026-12-10T22:57:44.740Z",
+      "dateLabel": "10/12/2026, 23:34:46 - 10/12/2026, 23:57:44",
+      "url": "https://7p5cmv229z-ops.github.io/wvw/?report=20261210-233446-ii0u",
+      "publishedBy": "7p5cmv229z-ops",
+      "summary": {
+        "borderlandsPct": 0.09433962264150944,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 48,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 29
+      }
+    },
     {
       "id": "20261004-222331-yn6d",
       "title": "Masnuelinn, Masnuelinx, Masnuelinxn",
